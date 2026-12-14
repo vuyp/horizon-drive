@@ -1,3 +1,9 @@
+# PittsburghDrive
+
+**New: City Bus mode.** Drive a 40 ft transit bus from the driver's seat through a small city with narrow streets and parked cars. Open `bus/index.html` through a local web server. See [bus/README.md](bus/README.md) for setup, controls and how it works.
+
+The rest of this page is about the original game this project is based on.
+
 # Horizon Drive
 
 An endless driving simulator that runs in your browser: a road through an alpine valley with forests, mountains, weather, day and night, and traffic.
